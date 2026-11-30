@@ -1,0 +1,236 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-11-30T12:23:51.262Z",
+  "item": {
+    "title": "Sklypų kaimynystė",
+    "subtitle": "Gretimų sklypų skaičius ir registruoti plotai"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "map",
+    "showHeader": false,
+    "theme": {
+      "mode": "light",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "ledger",
+        "name": "Ledger",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "966a335f92bea041a87699f9cbb2a753d1a00dcdc19c7de0e97d3ac0c127d160",
+        "guidance": "# Ledger\n\n## Overview\n\nFor apps about value and markets: real estate, retail sites, customers, sales territories, insurance and investment. The reader weighs a decision and expects polish. Quiet and expensive, like a private banking screen at dusk.\n\n## Colors\n\nDark mode is slate with soft periwinkle as the accent. Light mode is warm bone paper with a deep indigo accent, a slate header and apricot figures on it. Color is used sparingly: one accent, and warm neutrals that keep it from feeling cold.\n\n## Typography\n\nOne sans, with the app title and the figures large at a quiet medium weight. Titles are sentence case. Give money with its currency and period, and a change with its direction. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a wide, quiet side panel for comparing a small set of properties or market measures beside the map.\n\n## Elevation & Depth\n\nSoft shadows under cards. Floating panels are smoked glass: translucent with a strong blur.\n\n## Shapes\n\nLarge round corners on panels and blocks; chips stay fully round.\n\n## Components\n\n- **KPI:** two to four headline figures with currency and period: total value, average price, change on the year.\n- **List:** properties, sites or accounts, with the value as the subtitle; a ranked `chart` compares territories.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA dark gray basemap in dark mode and a light gray one in light mode, so graduated symbols and value classes carry the color.\n\n## Do's and Don'ts\n\n- Do state currency, period and source.\n- Do keep panels few and well spaced.\n- Don't add a second accent.\n- Don't fill the page with small cards.",
+        "tokens": {
+          "light": {
+            "background": "#f1eae3",
+            "surface": "#fffdfb",
+            "surfaceRaised": "#e9e4dd",
+            "foreground": "#151820",
+            "foregroundMuted": "#565b64",
+            "border": "#d9d5cf",
+            "accent": "#3e4999",
+            "accentHover": "#374087",
+            "accentActive": "#2f3774",
+            "accentLabel": "#ffffff",
+            "chrome": "#151820",
+            "chromeText": "#f4f1ed",
+            "chromeAccent": "#f4ba87"
+          },
+          "dark": {
+            "background": "#0e1017",
+            "surface": "#151820",
+            "surfaceRaised": "#1e212a",
+            "foreground": "#f4f1ed",
+            "foregroundMuted": "#999fa9",
+            "border": "#2a2e36",
+            "accent": "#a0b0f4",
+            "accentHover": "#abb9f5",
+            "accentActive": "#b7c3f7",
+            "accentLabel": "#0f1223"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 14,
+            "headingSize": 16,
+            "titleSize": 30,
+            "lineHeight": 1.5,
+            "titleWeight": 500,
+            "titleLetterSpacing": -0.022
+          },
+          "spacing": {
+            "gap": 16,
+            "padding": 16
+          },
+          "radius": 16,
+          "overlay": {
+            "opacity": 0.86,
+            "blur": 20
+          },
+          "chart": {
+            "light": [
+              "#3e4999",
+              "#aa5f04",
+              "#1f7fa2",
+              "#b4514e",
+              "#3d873f",
+              "#aa5182",
+              "#098777",
+              "#7a792a"
+            ],
+            "dark": [
+              "#a0b0f4",
+              "#cab043",
+              "#ef87d7",
+              "#92c268",
+              "#f78d9b",
+              "#48cba1",
+              "#f49665",
+              "#29d5e4"
+            ]
+          },
+          "style": {
+            "depth": "soft",
+            "figures": "display"
+          }
+        }
+      }
+    },
+    "layout": {
+      "right": {
+        "hidden": false,
+        "width": "420px",
+        "title": "Sklypo analizė",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "parcel-neighbors"
+          },
+          {
+            "type": "customMount",
+            "id": "similar-parcels",
+            "title": "Rask panašų sklypą"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "default-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "default-scale-bar",
+        "type": "scaleBar",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "parcel-neighbors",
+        "label": "Pasirinkto sklypo kaimynystės rodikliai",
+        "bundlePath": "./runtime/behaviors/parcel-neighbors-ccda19d7dce98466.js",
+        "sourceSha256": "ccda19d7dce98466ee813ba2e015d9d0ef7045d78bdbac04d44767144b1dd225",
+        "modulePaths": [],
+        "config": {
+          "layerId": "19bbcbbf2c8-layer-2"
+        },
+        "mounts": [
+          "parcel-neighbors"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "parcel-neighbor-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "19bbcbbf2c8-layer-2"
+            },
+            "actionId": "analyze-parcel-neighbors"
+          }
+        ],
+        "installedAt": "2026-11-30T12:33:03.206Z"
+      },
+      {
+        "id": "similar-parcels",
+        "label": "Panašūs sklypai pagal plotą, formą, perimetrą ir tankį",
+        "bundlePath": "./runtime/behaviors/similar-parcels-f71e0e0949830979.js",
+        "sourceSha256": "f71e0e09498309794bcbcb378522376afe546328f36508b6ddcba04179f01b29",
+        "modulePaths": [],
+        "config": {
+          "layerId": "19bbcbbf2c8-layer-2",
+          "candidateLimit": 200,
+          "densityRadius": 100
+        },
+        "mounts": [
+          "similar-parcels"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "similar-parcel-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "19bbcbbf2c8-layer-2"
+            },
+            "actionId": "choose-similar-parcel"
+          }
+        ],
+        "installedAt": "2026-11-30T12:37:12.885Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "5652d793-a652-474f-9737-4f08215d07ad",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://hb.maps.arcgis.com",
+      "mapId": "output-c290610e-43d0-470f-a107-1bcafc415af3",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-11-30T12:24:33.444Z",
+      "sourceItem": {
+        "itemId": "0692accb623e427fa809ccde7bd7a91f",
+        "portalUrl": "https://hb.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 0692accb623e427fa809ccde7bd7a91f at https://hb.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}

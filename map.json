@@ -1,0 +1,308 @@
+{
+  "operationalLayers": [
+    {
+      "id": "19bbcbbf2c8-layer-2",
+      "title": "Lietuvos Nekilnojamo turto registro kadastriniai žemės sklypai",
+      "url": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/ntr_sklypai/FeatureServer/0",
+      "itemId": "5c703c313e5d459783a17c70e485344b",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 25210.9022,
+        "fieldConfigurations": [
+          {
+            "name": "pask_tipas",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "osta_statusas",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "alias": "Seniūnijos pavadinimas",
+            "name": "sen_pavad"
+          },
+          {
+            "alias": "Seniūnijos kodas",
+            "name": "sen_kodas",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "alias": "Savivaldybės pavadinimas",
+            "name": "sav_pavad"
+          },
+          {
+            "alias": "Savivaldybės kodas",
+            "name": "sav_kodas",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "skl_plotas",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 3,
+              "minimumFractionDigits": 3,
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "data_rk",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "long",
+              "hour12": "always"
+            }
+          },
+          {
+            "name": "pastat_sk",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "adr_sk",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_rez",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_biosf_rez",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_park",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_draust",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_buf_aps_z",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_funkc_prior_z",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_biosf_polig",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "st_p_past",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "kvr_p",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "kvr_p_terit",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "kvr_p_terit_aps_z",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "kvr_obj_sk",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "never"
+            }
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "labelingInfo": [
+            {
+              "labelExpression": "[unikalus_nr]",
+              "labelExpressionInfo": {
+                "expression": "$feature[\"unikalus_nr\"]"
+              },
+              "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+              "maxScale": 0,
+              "minScale": 2466.678744,
+              "repeatLabel": true,
+              "symbol": {
+                "type": "esriTS",
+                "color": [
+                  38,
+                  38,
+                  38,
+                  255
+                ],
+                "font": {
+                  "family": "Arial",
+                  "size": 10.5
+                },
+                "horizontalAlignment": "center",
+                "kerning": true,
+                "haloColor": [
+                  247,
+                  247,
+                  247,
+                  255
+                ],
+                "haloSize": 1.6875,
+                "rotated": false,
+                "text": "",
+                "verticalAlignment": "baseline",
+                "xoffset": 0,
+                "yoffset": 0,
+                "angle": 0
+              }
+            }
+          ],
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMPolygonSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "capStyle": "Round",
+                    "joinStyle": "Round",
+                    "lineStyle3D": "Strip",
+                    "miterLimit": 10,
+                    "width": 1.875,
+                    "height3D": 1,
+                    "anchor3D": "Center",
+                    "color": [
+                      204,
+                      10,
+                      26,
+                      255
+                    ]
+                  },
+                  {
+                    "type": "CIMSolidFill",
+                    "enable": true,
+                    "color": [
+                      239,
+                      252,
+                      199,
+                      0
+                    ]
+                  }
+                ],
+                "angleAlignment": "Map"
+              }
+            }
+          }
+        }
+      },
+      "showLabels": true
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "mapslt_ortofoto_3018",
+        "opacity": 1,
+        "title": "Maps.lt ortofoto (LKS94)",
+        "url": "https://maps.lt/arcgis/rest/services/mapslt_ortofoto/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      }
+    ],
+    "title": "Maps.lt ortofoto (LKS94)"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3346,
+    "wkid": 2600
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "rotation": 358.928231883825,
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3346,
+          "wkid": 2600
+        },
+        "xmin": 492199.73709421244,
+        "ymin": 6078145.135266547,
+        "xmax": 494988.4510049736,
+        "ymax": 6080724.827925933
+      }
+    }
+  }
+}
