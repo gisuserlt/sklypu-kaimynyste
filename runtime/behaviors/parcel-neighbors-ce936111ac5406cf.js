@@ -48,6 +48,8 @@ export default async function install(app) {
  reset();
  const identify = f => f.attributes.kadastro_nr || f.attributes.unikalus_nr || ('ID ' + f.attributes.objectid);
  const area = f => {const v=f.attributes.skl_plotas;return typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : null;};
+ document.addEventListener('parcel-analysis-clear',reset);
+ app.onCleanup(()=>document.removeEventListener('parcel-analysis-clear',reset));
  app.actions.register('reset-parcel-neighbors', reset);
  app.actions.register('analyze-parcel-neighbors', async ({graphic}) => {
   const current = ++generation; controller?.abort(); controller = new AbortController(); const options={signal:controller.signal};
