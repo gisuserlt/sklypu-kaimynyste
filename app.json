@@ -156,31 +156,6 @@
     "interactions": [],
     "behaviors": [
       {
-        "id": "parcel-neighbors",
-        "label": "Pasirinkto sklypo kaimynystės rodikliai",
-        "bundlePath": "./runtime/behaviors/parcel-neighbors-ccda19d7dce98466.js",
-        "sourceSha256": "ccda19d7dce98466ee813ba2e015d9d0ef7045d78bdbac04d44767144b1dd225",
-        "modulePaths": [],
-        "config": {
-          "layerId": "19bbcbbf2c8-layer-2"
-        },
-        "mounts": [
-          "parcel-neighbors"
-        ],
-        "ownedLayerIds": [],
-        "interactions": [
-          {
-            "id": "parcel-neighbor-click",
-            "trigger": {
-              "type": "feature-click",
-              "layerId": "19bbcbbf2c8-layer-2"
-            },
-            "actionId": "analyze-parcel-neighbors"
-          }
-        ],
-        "installedAt": "2026-11-30T12:33:03.206Z"
-      },
-      {
         "id": "similar-parcels",
         "label": "Panašūs sklypai pagal plotą, formą, perimetrą ir tankį",
         "bundlePath": "./runtime/behaviors/similar-parcels-f71e0e0949830979.js",
@@ -206,6 +181,31 @@
           }
         ],
         "installedAt": "2026-11-30T12:37:12.885Z"
+      },
+      {
+        "id": "parcel-neighbors",
+        "label": "Pasirinkto sklypo kaimynystės rodikliai",
+        "bundlePath": "./runtime/behaviors/parcel-neighbors-a4eee26b9bd466d5.js",
+        "sourceSha256": "a4eee26b9bd466d53e3c066a37a32cc80cfa75ac0ca35e1d6dd51ef92d37ddce",
+        "modulePaths": [],
+        "config": {
+          "layerId": "19bbcbbf2c8-layer-2"
+        },
+        "mounts": [
+          "parcel-neighbors"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "parcel-neighbor-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "19bbcbbf2c8-layer-2"
+            },
+            "actionId": "analyze-parcel-neighbors"
+          }
+        ],
+        "installedAt": "2026-11-30T12:54:44.051Z"
       }
     ]
   },
