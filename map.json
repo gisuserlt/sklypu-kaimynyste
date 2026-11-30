@@ -2,6 +2,7 @@
   "operationalLayers": [
     {
       "id": "19bbcbbf2c8-layer-2",
+      "disablePopup": true,
       "title": "Lietuvos Nekilnojamo turto registro kadastriniai žemės sklypai",
       "url": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/ntr_sklypai/FeatureServer/0",
       "itemId": "5c703c313e5d459783a17c70e485344b",

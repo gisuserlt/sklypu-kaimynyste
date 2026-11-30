@@ -30,7 +30,7 @@ export default async function install(app) {
  note.textContent = 'Gretimi – bendra riba arba tašku besiliečiantys sklypai. Pasirinktas sklypas neįtraukiamas. Plotai – NTR įregistruoti, ha. Oranžine spalva paryškinami kaimynai.';
  note.style.cssText = 'font-size:12px;line-height:1.5;color:var(--app-text-muted);margin:0';
  root.append(chosen,status,grid,note); mount.replaceChildren(root);
- app.view.highlights.add({name:'parcel-neighbor-outline',color:'#e79b28',haloOpacity:1,fillOpacity:0.15});
+ app.view.highlights.add({name:'parcel-neighbor-outline',color:'#ff8800',haloOpacity:1,fillOpacity:0.55});
  const profile = app.view.highlights.find(h => h.name === 'parcel-neighbor-outline');
  app.view.highlights.add({name:'neighbor-extreme-blue',color:'#0080ff',haloOpacity:1,fillOpacity:0.65});
  const blueProfile=app.view.highlights.find(h=>h.name==='neighbor-extreme-blue');
